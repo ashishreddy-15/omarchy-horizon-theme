@@ -14,31 +14,31 @@ active-border            = "#6fa3b8"
 active-border-foreground = "#2e342a"
 
 [controls]
-normal-color        = "#20251d"
-normal-fill-alpha   = 0.55
-normal-border       = "#2e342a"
+normal-color        = "#d8dbd2"
+normal-fill-alpha   = 0.04
+normal-border       = "#3a4235"
 normal-border-width = 1
-normal-border-alpha = 0.85
+normal-border-alpha = 0.9
 
-hover-cursor-color        = "#222820"
-hover-cursor-fill-alpha   = 0.9
+hover-cursor-color        = "#d8dbd2"
+hover-cursor-fill-alpha   = 0.09
 hover-cursor-border       = "#6fa3b8"
 hover-cursor-border-width = 1
-hover-cursor-border-alpha = 0.5
+hover-cursor-border-alpha = 0.55
 
-focus-color        = "#222820"
-focus-fill-alpha   = 0.9
+focus-color        = "#d8dbd2"
+focus-fill-alpha   = 0.09
 focus-border       = "#6fa3b8"
 focus-border-width = 1
-focus-border-alpha = 0.65
+focus-border-alpha = 0.7
 
-selected-color        = "#222820"
-selected-fill-alpha   = 1.0
+selected-color        = "#6fa3b8"
+selected-fill-alpha   = 0.22
 selected-border       = "#6fa3b8"
 selected-border-width = 1
-selected-border-alpha = 0.65
+selected-border-alpha = 0.7
 
-pressed-fill-alpha   = 0.95
+pressed-fill-alpha   = 0.28
 selection-fill-alpha = 0.35
 
 [spacing]
